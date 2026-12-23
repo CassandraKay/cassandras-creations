@@ -1,0 +1,112 @@
+:root {
+	--deeppink: #D81B60;
+	--black: #121212;
+	--softpink: #f8bbd0;
+	--white: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-size: 16px;
+	background-color: var(--black);
+}
+
+
+#header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: var(--black);
+}
+
+.site-logo {
+	width: 200px;
+	height: auto;
+	display: block;
+}
+
+.nav-list {
+	gap: 10px;
+	display: flex;
+}
+
+.nav-list span {
+	color: var(--softpink);
+}
+
+.list-item {
+	list-style-type: none;
+}
+
+.list-item a {
+	color: var(--white);
+	text-decoration: none;
+	transition: color 0.4s ease;
+}
+
+.list-item a:hover {
+	color: var(--softpink);
+}
+
+.list-item:not(:last-child)::after {
+	content: "|";
+	color: var(--softpink);
+	margin-left: 10px;
+}
+
+#hero {
+	gap: 30px;
+	margin: 1.2rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.hero-content {
+	padding: .5rem;
+}
+
+.hero-content h1 {
+	color: var(--deeppink);
+	font-size: 3rem;
+}
+
+.hero-content h2 {
+	color: var(--softpink);
+	font-size: 1.5rem;
+	font-weight: 500;
+}
+
+.hero-content p {
+	color: var(--white);
+	font-size: 1.1rem;
+	line-height: 1.7;
+}
+
+.btn {
+	color: var(--black);
+	padding: 12px 24px;
+	border-radius: 8px;
+	text-decoration: none;
+	display: inline-block;
+	transition: color 0.3s ease;
+	background-color: var(--softpink);
+}
+
+.btn:hover {
+	color: var(--deeppink);
+}
+
+.hero-image img {
+	width: 100%;
+	max-width: 450px;
+	height: auto;
+	border-radius: 40px;
+}
