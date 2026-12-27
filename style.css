@@ -1,8 +1,8 @@
 :root {
-	--deeppink: #D81B60;
-	--black: #121212;
-	--softpink: #f8bbd0;
-	--white: #ffffff;
+  --deeppink: #d81b60;
+  --black: #121212;
+  --softpink: #f8bbd0;
+  --white: #ffffff;
 }
 
 *,
@@ -12,124 +12,130 @@
 }
 
 body {
-	margin: 0;
-	padding: 0;
-	font-size: 16px;
-	background-color: var(--black);
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  background-color: var(--black);
 }
 
-
 #header {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	background-color: var(--black);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 50px;
+  background-color: var(--black);
 }
 
 .site-logo {
-	width: 200px;
-	height: auto;
-	display: block;
+  width: 200px;
+  height: auto;
+  display: block;
 }
 
 .nav-list {
-	gap: 10px;
-	display: flex;
+  gap: 10px;
+  display: flex;
 }
 
 .list-item {
-	list-style-type: none;
+  list-style-type: none;
 }
 
 .list-item a {
-	color: var(--white);
-	text-decoration: none;
-	transition: color 0.4s ease;
+  color: var(--white);
+  text-decoration: none;
+  transition: color 0.4s ease;
 }
 
 .list-item a:hover {
-	color: var(--softpink);
+  color: var(--softpink);
 }
 
 .list-item:not(:last-child)::after {
-	content: "|";
-	color: var(--softpink);
-	margin-left: 10px;
+  content: "|";
+  color: var(--softpink);
+  margin-left: 10px;
 }
 
 #hero {
-	gap: 30px;
-	margin: 1.2rem;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
+  gap: 30px;
+  margin: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .hero-content {
-	padding: .5rem;
+  padding: 0.5rem;
 }
 
 .hero-content h1 {
-	color: var(--deeppink);
-	font-size: 3rem;
+  color: var(--deeppink);
+  font-size: 3rem;
 }
 
 .hero-content h2 {
-	color: var(--softpink);
-	font-size: 1.5rem;
-	font-weight: 500;
+  color: var(--softpink);
+  font-size: 1.5rem;
+  font-weight: 500;
 }
 
 .hero-content p {
-	color: var(--white);
-	font-size: 1.1rem;
-	line-height: 1.7;
+  color: var(--white);
+  font-size: 1.1rem;
+  line-height: 1.7;
 }
 
 .hero-buttons {
-	display: flex;
-	gap: 15px;
+  display: flex;
+  gap: 15px;
 }
 
 .btn {
-	padding: 12px 24px;
-	border-radius: 8px;
-	text-decoration: none;
-	display: inline-block;
-	transition: color 0.3s ease, background-color 0.3s ease;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .btn:hover {
-	color: var(--deeppink);
+  color: var(--deeppink);
 }
 
 .btn-primary {
-	background-color: var(--deeppink);
-	color: var(--white);
-	border: 1px solid var(--deeppink);
+  background-color: var(--deeppink);
+  color: var(--white);
+  border: 1px solid var(--deeppink);
 }
 
 .btn-primary:hover {
-	background-color: var(--softpink);
-	color: var(--black);
+  background-color: var(--softpink);
+  color: var(--black);
 }
 
 .btn-secondary {
-	background-color: transparent;
-	border: 1px solid var(--deeppink);
-	color: var(--white);
+  background-color: transparent;
+  border: 1px solid var(--deeppink);
+  color: var(--white);
 }
 
 .btn-secondary:hover {
-	background-color: var(--deeppink);
-	color: var(--softpink);
+  background-color: var(--deeppink);
+  color: var(--softpink);
 }
 
 .hero-image img {
-	width: 100%;
-	max-width: 450px;
-	height: auto;
-	border-radius: 40px;
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 40px;
 }
 
 /* ==========================
@@ -137,39 +143,42 @@ body {
    ========================== */
 
 @media (max-width: 768px) {
+  #header {
+    flex-direction: column;
+    padding: 15px;
 
-	#header {
-		flex-direction: column;
-		padding: 15px;
+    .nav-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+    }
 
-		.nav-list {
-			flex-wrap: wrap;
-			justify-content: center;
-			padding: 0;
-		}
+    #hero {
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
 
-		#hero {
-			flex-direction: column;
-			text-align: center;
-			gap: 20px;
-		}
+    .hero-content h1 {
+      font-size: 2.2rem;
+    }
 
-		.hero-content h1 {
-			font-size: 2.2rem;
-		}
+    .hero-content h2 {
+      font-size: 1.2rem;
+    }
 
-		.hero-content h2 {
-			font-size: 1.2rem;
-		}
+    .hero-buttons {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
 
-		.hero-buttons {
-			justify-content: center;
-			flex-wrap: wrap;
-		}
-
-		.hero-image img {
-			max-width: 100%;
-			border-radius: 20px;
-		}
-	}
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 20px;
+    }
+  }
 }
