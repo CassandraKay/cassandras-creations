@@ -380,10 +380,125 @@ body {
 }
 
 /* ==========================
+   MY PROJECTS SECTION
+   ========================== */
+
+#projects {
+  background: linear-gradient(
+    135deg,
+    #121212 0%,
+    #24101b 100%
+  );
+
+  padding: 80px 30px;
+  color: var(--white);
+}
+
+/* Projects Container */
+
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.projects-container h2 {
+  color: var(--deeppink);
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Introduction */
+
+.projects-intro {
+  color: var(--softpink);
+  font-size: 1.2rem;
+  line-height: 1.8;
+  text-align: center;
+
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+/* Projects Grid */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Project Cards */
+
+.project-card {
+  background-color: #1e1e1e;
+
+  border: 1px solid var(--deeppink);
+  border-radius: 18px;
+
+  padding: 30px 25px;
+
+  box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 25px rgba(216, 27, 96, 0.4);
+}
+
+/* Project Headings */
+
+.project-card h3 {
+  color: var(--softpink);
+  font-size: 1.4rem;
+  margin-top: 0;
+}
+
+/* Project Descriptions */
+
+.project-card p {
+  color: var(--white);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Technologies */
+
+.project-tech {
+  color: var(--softpink) !important;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+/* Project Status */
+
+.project-status {
+  display: inline-block;
+
+  margin-top: 15px;
+  padding: 8px 14px;
+
+  background-color: var(--deeppink);
+  color: var(--white);
+
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* ==========================
    Mobile Responsive Design
    ========================== */
 
 @media (max-width: 768px) {
+
   /* Header */
   #header {
     flex-direction: column;
@@ -481,3 +596,32 @@ body {
 	.about-card {
 		padding: 25px 20px;
 	}
+
+  /* Projects Mobile Styling */
+
+  #projects {
+    padding: 50px 20px;
+  }
+
+  .projects-container h2 {
+    font-size: 2rem;
+  }
+
+  .projects-intro {
+    font-size: 1rem;
+    margin-bottom: 35px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 25px 20px;
+  }
+
+  .project-card h3 {
+    font-size: 1.2rem;
+  }
+}
