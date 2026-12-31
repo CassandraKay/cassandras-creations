@@ -5,6 +5,10 @@
   --white: #ffffff;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 *,
 *::before,
 *::after {
@@ -224,37 +228,38 @@ body {
    ========================== */
 
 .about-cards {
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	gap: 25px;
-	margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
 }
 
 .about-card {
-	background-color: var(--black);
-	border: 1px solid var(--deeppink);
-	border-radius: 15px;
-	padding: 30px 20px;
-	text-align: center;
-	transition: transform 0.3s ease,
-							box-shadow 0.3s ease;
+  background-color: var(--black);
+  border: 1px solid var(--deeppink);
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .about-card:hover {
-	transform: translateY(-5px);
-	box-shadow: 0 0 25px rgba(216, 27, 96, 0.4);
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(216, 27, 96, 0.4);
 }
 
 .about-card h3 {
-	color: var(--softpink);
-	font-size: 1.4rem;
-	margin-bottom: 15px;
+  color: var(--softpink);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
 }
 
 .about-card p {
-	color: var(--white);
-	font-size: 1rem;
-	line-height: 1.6;
+  color: var(--white);
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 /* ==========================
@@ -332,8 +337,9 @@ body {
 
   box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 /* Timeline Dots */
@@ -384,11 +390,7 @@ body {
    ========================== */
 
 #projects {
-  background: linear-gradient(
-    135deg,
-    #121212 0%,
-    #24101b 100%
-  );
+  background: linear-gradient(135deg, #121212 0%, #24101b 100%);
 
   padding: 80px 30px;
   color: var(--white);
@@ -442,8 +444,9 @@ body {
 
   box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 /* Hover Effect */
@@ -554,8 +557,9 @@ body {
 
   box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 /* Hover Effects */
@@ -591,11 +595,7 @@ body {
    ========================== */
 
 #blog {
-  background: linear-gradient(
-    135deg,
-    #121212 0%,
-    #24101b 100%
-  );
+  background: linear-gradient(135deg, #121212 0%, #24101b 100%);
   padding: 80px 30px;
   color: var(--white);
 }
@@ -643,8 +643,9 @@ body {
   border-radius: 18px;
   padding: 30px 25px;
   box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 /* Blog Hover Effects */
@@ -743,8 +744,9 @@ body {
 
   box-shadow: 0 0 15px rgba(216, 27, 96, 0.15);
 
-  transition: transform 0.3s ease,
-              box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 /* Hover Effects */
@@ -785,9 +787,6 @@ body {
   font-size: 0.9rem;
   font-weight: bold;
 }
-
-
-
 
 /* ==========================
    Mobile Responsive Design
@@ -884,14 +883,14 @@ body {
     font-size: 1.2rem !important;
   }
 
-	.about-cards {
-		grid-template-columns: 1fr;
-		gap: 20px;
-	}
+  .about-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 
-	.about-card {
-		padding: 25px 20px;
-	}
+  .about-card {
+    padding: 25px 20px;
+  }
 
   /* Projects Mobile Styling */
 
@@ -975,5 +974,42 @@ body {
 
   .blog-card h3 {
     font-size: 1.2rem;
+  }
+
+  /* Video Mobile Styling */
+
+  #videos {
+    padding: 50px 20px;
+  }
+
+  .videos-container h2 {
+    font-size: 2rem;
+  }
+
+  .videos-intro {
+    font-size: 1rem;
+
+    margin-bottom: 35px;
+  }
+
+  .videos-grid {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .video-card {
+    padding: 25px 20px;
+  }
+
+  .video-card h3 {
+    font-size: 1.2rem;
+  }
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
 }
